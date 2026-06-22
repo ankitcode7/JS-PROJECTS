@@ -1,0 +1,64 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+}
+.main{
+  background-color: black;
+  height: auto;
+  max-height: 100%;
+  width: 100%;
+  color: aliceblue;
+  display: flex;
+  
+  align-items: center;
+padding-top: 80px;
+ 
+}
+.inp{
+  background-color: rgb(87, 84, 81);
+  padding: 10px 20px;
+  border-radius: 4px;
+  color: aliceblue;
+  border-color: rgb(255, 255, 255);
+  box-shadow: 1px 1px 16px white;
+  font-size: larger;
+}
+.inp::placeholder{
+  color: aliceblue;
+  font-size: larger;
+}
+.imgbox{
+height: 380px;
+width: 320px;
+position: relative;
+margin-top: 38px;
+overflow: hidden;
+
+}
+img{
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+  
+}
+.text_wrapper{
+  font-size: smaller;
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  padding:15px 10px;
+  width: 100%;
+  color: white;
+}
+#cards-container{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(0, 0, 0);
+}

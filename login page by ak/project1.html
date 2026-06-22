@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="project1.css">
+</head>
+<body>
+<div id = "bodys">
+    <div class="container">
+    <h2>Create Account</h2>
+<form>
+
+    <!-- Email area-->
+<div class ="field">
+<label for="email"> Email</label>
+ <input autocomplete="off" type="email" id = "email" placeholder="example@gmail.com">
+ <span id = "email_war" class = "warning"><small>Enter a valid Gmail address.</small></span>
+</div>
+
+<!--Password Area-->
+<div class ="field">
+<label for="password">Password</label>   
+<input id ="password" type ="password" placeholder="Enter password">
+<span id = "pass_warn" class = "warning"><small>Use 8+ char,uppercase,symbol and numbers.</small></span>
+</div>
+
+<!--Confirm password-->
+<div class ="field">
+<label for="conform">Confirm password</label>
+<input type="password" id="confirm_pass" placeholder="Repeat your password">
+<span id = "co_pass" class = "warning"><small>Must match your password above.</small></span>
+</div>
+
+<!--Sumbit area-->
+<button type = "submit">Confirm and Submit</button>
+<p id = "success">You got it</p>
+</form>
+</div>
+</div>
+
+<script src="project1.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(167, 162, 157);
+}
+ .main{ display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    
+}
+.box{
+    
+    max-width: 350px;
+    max-height: 450px;
+    height: 120px;
+    background-color: rgba(26, 25, 25, 0.747);
+    width: 250px;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0px 8px 18px black;
+    text-align: center;
+}
+.progess{
+   height: 20px;
+   background-color: rgb(100, 98, 98);
+   margin: 10px;
+   border-radius: 8px;
+   overflow: hidden;
+}
+h4{
+    margin-top: 10px;
+}
+.progessbar{
+ background-color: rgb(255, 255, 255);
+ width: 0px;
+ height: 100%;
+
+}
